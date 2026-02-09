@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About YourName</title>
+</head>
+
+<body>
+<header>
+<img id="logo" src+"images/logo.png" alt+"Webste Logo">
+
+<h1>Wajd Mohammed</h1>
+<div id="navigation">
+  <a href="index.html">Home Page</a>
+  <a href="about-me.html">About Me</s>
+</div>
+
+</header>
+
+<main>
+ <dl>
+ <dt><b>My Skills:</b></dt>
+ <dd>
+ hfvjfeuvfhvksdbcnkdbvjkgburgurvjkdbvjkcbvjkbrugvudcbdsvkbjkvhwuvhjkwbvjk
+ </dd>
+ <dt><b>My Education:</b></dt>
+ <dd>
+ hufuiwghghfjgheujfheufhjkwqfjkgfuiteigehjfbhgweugfjk
+ <dd>
+ </dl>
+ 
+</main>
+
+<div id="sidebar">
+  <ul>
+    <li><a href="index.html">Home Page</a></li>
+	    <li><a href="about-me.html">About Me</a></li>
+	</ul>
+	</div>
+
+
+<footer>
+<p>&copy; 2025 IT312 Lab</p>
+</footer>
+
+</body>
+</html>
